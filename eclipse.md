@@ -39,3 +39,22 @@ for PROJECT in `find $PWD -name .project`; do
 done
 cd $ROOT
 ```
+## Some preliminary settings for Eclipse
+Go to Window->Preferences->C/C++->Build->Settings and select the "Discovery" tab. In "CDT GCC Build Output Parser [ Shared ]" prepend ".*" to the regular expressions, e.g.:
+```
+(.*gcc)|(.*[gc]\+\+)|(.*clang)
+```
+On same page check "Project" for "Container to keep discovered entries". Then, in "CDT GCC Built-in Compiler Settings [ Shared ]" add the "-std=c++11" flag to obtain e.g.:
+```
+${COMMAND} -E -P -v -dD -std=c++11 "${INPUTS}"
+```
+## Adding the project to Eclipse
+File → New → Project... → Makefile Project with Existing Code
+Now choose a name and give the location of the catkin_ws/src folder, choose LinuxGCC and finish.
+
+## Some build setup
+1. Right click on the project you just created and go to "C/C++ Build"->Environment add a variable VERBOSE with value 1, add to all configurations and apply.
+2. In "C/C++ General"->"Paths and Symbols", tab "Symbols", add __GXX_EXPERIMENTAL_CXX0X__ in "GNU C++" with no value and apply.
+3. Go to "C/C++ General"->"Preprocessor Includes", "Providers" tab. Check "CDT GCC Build Output Parser" and "CDT GCC Built-in Compiler Settings" and verify that you "Use global provider shared between projects" in both. Then press apply and ok.
+
+## Set additional indexer settings
