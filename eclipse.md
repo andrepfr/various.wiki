@@ -54,7 +54,7 @@ Now choose a name and give the location of the catkin_ws/src folder, choose Linu
 
 ## Some build setup
 1. Right click on the project you just created and go to "C/C++ Build"->Environment add a variable VERBOSE with value 1, add to all configurations and apply.
-2. In "C/C++ General"->"Paths and Symbols", tab "Symbols", add __GXX_EXPERIMENTAL_CXX0X__ in "GNU C++" with no value and apply.
+2. In "C/C++ General"->"Paths and Symbols", tab "Symbols", add `__GXX_EXPERIMENTAL_CXX0X__` in "GNU C++" with no value and apply.
 3. Go to "C/C++ General"->"Preprocessor Includes", "Providers" tab. Check "CDT GCC Build Output Parser" and "CDT GCC Built-in Compiler Settings" and verify that you "Use global provider shared between projects" in both. Then press apply and ok.
 
 ## Set additional indexer settings
