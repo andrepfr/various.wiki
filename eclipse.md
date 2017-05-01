@@ -58,3 +58,21 @@ Now choose a name and give the location of the catkin_ws/src folder, choose Linu
 3. Go to "C/C++ General"->"Preprocessor Includes", "Providers" tab. Check "CDT GCC Build Output Parser" and "CDT GCC Built-in Compiler Settings" and verify that you "Use global provider shared between projects" in both. Then press apply and ok.
 
 ## Set additional indexer settings
+1. Right click on the project and go to "Properties" -> "C++-General" -> "Paths and Symbols"
+2. In the "Includes" tab select "GNU C++" under "Languages" click "Add" and add:
+```
+/usr/include/c++/5
+/usr/include/x86_64-linux-gnu/c++/5
+[PATH_TO_CATKIN_WS]/devel/include
+```
+3. In the "Libraries" tab make sure you have an entry "stdc++".
+4. In the "Library Paths" tab click "Add" and add:
+```
+/usr/lib/gcc/x86_64-linux-gnu/5
+```
+5. Go to "C/C++ General" -> "Indexer", and click on "Enable project specific settings" and "Allow heuristic resolution of includes".
+6. Go to C/C++ -> Build -> Settings -> Discovery -> CDT GCC Built-In Compiler Settings, add "-std=c++11" to the command line, i.e. it should say 
+```
+${COMMAND} ${FLAGS} -E -P -v -dD "${INPUTS}" -std=c++11
+```
+7. Now rebuild the index by right clicking on the project and under "Index" select "Rebuild".
