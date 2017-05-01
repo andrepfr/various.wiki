@@ -94,3 +94,6 @@ Another option is to use Eclipsify and import every package separate. This has t
 ```
 eclipsify -s -W devel/ CATKIN_PACKAGE
 ```
+2. File -> Import -> Existing Projects into Workspace -> Select the root directory: Browse... -> Choose your catkin_ws/src. Then "Deselect All" and then only select the package you want and Finish.
+3. Then right click on the freshly added package and go to Properties → C/C++ General → Preprocessor Include Paths, Macros etc. -> Providers -> CDT GCC Build Output Parser -> check "Use global provier shared between projects"
+4. Clean project by right clicking on it -> "Clean Project" and then build it "Build Project".
