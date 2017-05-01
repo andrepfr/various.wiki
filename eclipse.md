@@ -86,3 +86,11 @@ In the Builder Settings tab
 In the Behavior tab
 5. Build (incremental build) `""`
 6. Clean `--make-args clean`
+
+## Eclipsify
+Another option is to use Eclipsify and import every package separate. This has the advantage that most of the settings are already done. However, in order to get good linkage between the different files, lots of packages need to be imported which can be very annoying for large projects.
+
+1. Go to the root of your catkin workspace and type:
+```
+eclipsify -s -W devel/ CATKIN_PACKAGE
+```
