@@ -49,11 +49,11 @@ On same page check "Project" for "Container to keep discovered entries". Then, i
 ${COMMAND} -E -P -v -dD -std=c++11 "${INPUTS}"
 ```
 ## Adding the project to Eclipse
-File → New → Project... → Makefile Project with Existing Code
+File → New → Project... → C/C++ -> Makefile Project with Existing Code
 Now choose a name and give the location of the catkin_ws/src folder, choose LinuxGCC and finish.
 
 ## Some build setup
-1. Right click on the project you just created and go to "C/C++ Build"->Environment add a variable VERBOSE with value 1, add to all configurations and apply.
+1. Right click on the project you just created and go to "Properties" -> "C/C++ Build" -> "Environment" and add a variable VERBOSE with value 1, add to all configurations and apply.
 2. In "C/C++ General"->"Paths and Symbols", tab "Symbols", add `__GXX_EXPERIMENTAL_CXX0X__` in "GNU C++" with no value and apply.
 3. Go to "C/C++ General"->"Preprocessor Includes", "Providers" tab. Check "CDT GCC Build Output Parser" and "CDT GCC Built-in Compiler Settings" and verify that you "Use global provider shared between projects" in both. Then press apply and ok.
 
@@ -71,7 +71,7 @@ Now choose a name and give the location of the catkin_ws/src folder, choose Linu
 /usr/lib/gcc/x86_64-linux-gnu/5
 ```
 5. Go to "C/C++ General" -> "Indexer", and click on "Enable project specific settings" and "Allow heuristic resolution of includes".
-6. Go to C/C++ -> Build -> Settings -> Discovery -> CDT GCC Built-In Compiler Settings, add "-std=c++11" to the command line, i.e. it should say 
+6. Next go to Window -> Preferences -> C/C++ -> Build -> Settings -> Discovery -> CDT GCC Built-In Compiler Settings, add "-std=c++11" to the command line, i.e. it should say 
 ```
 ${COMMAND} ${FLAGS} -E -P -v -dD "${INPUTS}" -std=c++11
 ```
