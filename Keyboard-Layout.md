@@ -26,3 +26,5 @@ xkb_symbols "ap"
 };
 
 ```
+4. Now we just need to configure Ubuntu to switch the keyboard layout by pressing Caps Lock.
+System Settings -> Keyboard -> Shortccuts -> Typing -> Switch to next source -> Now press the "Caps Lock" key.
