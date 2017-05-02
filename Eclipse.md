@@ -81,7 +81,7 @@ ${COMMAND} ${FLAGS} -E -P -v -dD "${INPUTS}" -std=c++11
 1. Right click on your Project -> Properties ->  C/C++ Build tab → Manage Configuration → New
 2. Name your build configuration.
 In the Builder Settings tab
-3. Build command: `catkin build PACKAGE_NAME --force-color --no-status -v -j8
+3. Build command: `catkin build PACKAGE_NAME --force-color --no-status -v -j8`
 4. Build directory: `/home/USERNAME/CATKIN_WS/build`
 In the Behavior tab
 5. Build (incremental build) `""`
