@@ -1,5 +1,6 @@
 I use Caps Lock to switch between US standard and my personal US umlaut layout.
 
+## Linux Ubuntu 16.04
 1. We need to deactivate the standard function of Caps Lock:
 ```
 sudo apt-get install gnome-tweak-tool
@@ -28,3 +29,9 @@ xkb_symbols "ap"
 ```
 4. Now we just need to configure Ubuntu to switch the keyboard layout by pressing Caps Lock.
 System Settings -> Keyboard -> Shortccuts -> Typing -> Switch to next source -> Now press the "Caps Lock" key.
+
+## Windows 10
+1. Control Panel -> Clock, Language, and Region -> Language -> Advanced settings -> Change language bar hot keys -> Advanced Key Settings
+2. Choose "Press the SHIFT key" to turn off Caps Lock. All key sequences for the Action can be (none).
+3. Download the keyla program: 'http://www.softpedia.com/get/Office-tools/Other-Office-Tools/Keyla.shtml'
+4. Go to Common -> Shortcut to switch layout -> Caps Lock
