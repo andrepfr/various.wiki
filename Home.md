@@ -1,4 +1,4 @@
 * [Introduction](Introduction)
 * [Eclipse](Eclipse)
 * [Bashrc](Bashrc)
-* [Keyboard Layout](keyboard_layout)
+* [Keyboard Layout](Keyboard Layout)
