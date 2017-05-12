@@ -30,6 +30,12 @@ xkb_symbols "ap"
 4. Now we just need to configure Ubuntu to switch the keyboard layout by pressing Caps Lock.
 System Settings -> Keyboard -> Shortccuts -> Typing -> Switch to next source -> Now press the "Caps Lock" key.
 
+### Troubleshooting
+If for some reason you sometimes have troubles switching the input source, you might have the problem that the system "forgets" your way to switch the source. So we can put the following code into the /etc/rc.local
+```
+dconf write /org/gnome/desktop/wm/keybindings/switch-input-source "['0xffffff']"
+```
+
 ## Windows 10
 1. Control Panel -> Clock, Language, and Region -> Language -> Advanced settings -> Change language bar hot keys -> Advanced Key Settings
 2. Choose "Press the SHIFT key" to turn off Caps Lock. All key sequences for the Action can be (none).
