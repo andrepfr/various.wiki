@@ -36,6 +36,12 @@ If for some reason you sometimes have troubles switching the input source, you m
 dconf write /org/gnome/desktop/wm/keybindings/switch-input-source "['0xffffff']"
 ```
 
+If this also does not work. It is because the /etc/rc.local is not executed. Try using crontab:
+```
+sudo crontab -e
+```
+Then add the following to the end of the file: `/etc/rc.local`
+
 ## Windows 10
 1. Control Panel -> Clock, Language, and Region -> Language -> Advanced settings -> Change language bar hot keys -> Advanced Key Settings
 2. Choose "Press the SHIFT key" to turn off Caps Lock. All key sequences for the Action can be (none).
