@@ -35,6 +35,10 @@ If for some reason you sometimes have troubles switching the input source, you m
 ```
 dconf write /org/gnome/desktop/wm/keybindings/switch-input-source "['0xffffff']"
 ```
+Now we just need to enable the rc-local.service:
+```
+sudo systemctl enable rc-local.service
+```
 
 If this also does not work. It is because the /etc/rc.local is not executed. Try using crontab:
 ```
