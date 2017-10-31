@@ -1,13 +1,14 @@
-Ubuntu 16.04 working on Lenovo P50 with NVIDIA driver
+# Ubuntu 16.04.3 working on Lenovo P50 with NVIDIA drivers
+
+So far it is (at least for me) very painful to use the P50 with multiple screens. The following steps should bring it to a usable state.
 
 1. Disable hybrid graphic cards in the bios under the display settings.
-2. Install ubuntu 16.04
-3. Install the nvidia drivers through the software center (version 367)
-4. Do not edit anything in the Nvidia X Server settings.
-5. Make sure the have a proper ~/.config/monitors.xml
-6. Copy this properly working monitors xml into the lighdm:
+2. Install the nvidia drivers through the software center (version 375)
+3. Do not edit anything in the Nvidia X Server settings.
+4. Make sure the have a proper ~/.config/monitors.xml
+5. Copy this properly working monitors xml into the lighdm:
 sudo cp .config/monitors.xml /var/lib/lightdm/.config
-7. Maybe protect the monitors file such that it can not be changed:
+6. Maybe protect the monitors file such that it can not be changed:
 sudo chattr +i ~/.config/monitors.xml
 
 
