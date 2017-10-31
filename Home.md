@@ -2,3 +2,4 @@
 * [Eclipse](Eclipse)
 * [Bashrc](Bashrc)
 * [Keyboard Layout](Keyboard-Layout)
+* [Lenovo P50](Lenovo-P50)
